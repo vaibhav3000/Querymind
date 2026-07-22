@@ -9,7 +9,7 @@ load_dotenv()
 ELASTIC_URL = os.getenv("ELASTIC_URL").rstrip('/')          # e.g. https://your-project.es.us-central1.gcp.elastic-cloud.com
 ELASTIC_API_KEY = os.getenv("ELASTIC_API_KEY")
 if not ELASTIC_URL or not ELASTIC_API_KEY:
-    raise ValueError("❌ Set ELASTIC_URL and ELASTIC_API_KEY in .env")
+    raise ValueError(" Set ELASTIC_URL and ELASTIC_API_KEY in .env")
 
 print("Trying to connect to:", ELASTIC_URL)
 es = Elasticsearch(

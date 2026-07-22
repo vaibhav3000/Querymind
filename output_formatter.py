@@ -1,5 +1,5 @@
 """
-QueryMind — Layer 4: Output Formatter
+QueryMind - Layer 4: Output Formatter
 Generates Markdown reports, structured JSON, and audit logs.
 """
 from datetime import datetime

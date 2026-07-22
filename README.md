@@ -20,38 +20,38 @@ QueryMind translates free-form natural language business questions into highly o
 
 ```mermaid
 flowchart TB
-    subgraph Input["📝 Input Layer"]
+    subgraph Input[" Input Layer"]
         U[("User / Dashboard")]
         Q["Natural Language Query"]
     end
 
-    subgraph Translate["🔤 Layer 1: Intent Translation"]
+    subgraph Translate[" Layer 1: Intent Translation"]
         TA["Query Translation Agent<br/><i>Gemini → ES|QL</i>"]
         SV["Semantic Validator<br/><i>Ensures query structure & intent match</i>"]
     end
 
-    subgraph Execute["⚡ Layer 2: Elastic Execution"]
+    subgraph Execute[" Layer 2: Elastic Execution"]
         EE["Elastic MCP Executor<br/><i>ES|QL Query Execution</i>"]
         FB["Fallback Strategy<br/><i>Automatic query relaxation</i>"]
         MQ["Mock Data Generator<br/><i>Offline sandbox mode</i>"]
     end
 
-    subgraph Reason["🧠 Layer 3: Reasoning"]
+    subgraph Reason[" Layer 3: Reasoning"]
         RA["Reasoning Agent<br/><i>Gemini-powered analysis</i>"]
         FV["Fact Validator<br/><i>Verifies findings against data</i>"]
         CB["Chart Builder<br/><i>Chart.js config generation</i>"]
     end
 
-    subgraph Output["📊 Layer 4: Output"]
+    subgraph Output[" Layer 4: Output"]
         OF["Output Formatter<br/><i>Markdown + JSON + Charts</i>"]
         AR["API Response"]
-        D[("📈 Dashboard UI")]
+        D[(" Dashboard UI")]
     end
 
     U --> Q --> TA
     TA --> SV
-    SV -- "✅ Valid" --> EE
-    SV -- "❌ Invalid → Retry" --> TA
+    SV -- " Valid" --> EE
+    SV -- " Invalid → Retry" --> TA
     EE -- "Fallback needed" --> FB --> EE
     EE -- "Mock mode" --> MQ --> EE
     EE --> RA
@@ -71,15 +71,15 @@ flowchart TB
 
 ```mermaid
 flowchart LR
-    A["1️⃣ Clone Repository<br/><code>git clone ...</code>"] --> B["2️⃣ Create Virtual Env<br/><code>python -m venv venv</code>"]
-    B --> C["3️⃣ Install Dependencies<br/><code>pip install -r requirements.txt</code>"]
-    C --> D["4️⃣ Configure .env<br/><code>cp .env.example .env</code>"]
+    A["1 Clone Repository<br/><code>git clone ...</code>"] --> B["2 Create Virtual Env<br/><code>python -m venv venv</code>"]
+    B --> C["3 Install Dependencies<br/><code>pip install -r requirements.txt</code>"]
+    C --> D["4 Configure .env<br/><code>cp .env.example .env</code>"]
     D --> E{"MOCK_MODE?"}
-    E -- "✅ true (default)<br/>No API keys needed" --> F["5️⃣ Start Server<br/><code>uvicorn main:app --port 8000</code>"]
-    E -- "❌ false<br/>Set GEMINI_API_KEY<br/>& ELASTIC_ENDPOINT" --> F
-    F --> G["6️⃣ Open Browser<br/><code>http://localhost:8000</code>"]
-    G --> H["7️⃣ Ask Questions<br/>in Natural Language"]
-    H --> I["8️⃣ Get Insights<br/>& Visualizations"]
+    E -- " true (default)<br/>No API keys needed" --> F["5 Start Server<br/><code>uvicorn main:app --port 8000</code>"]
+    E -- " false<br/>Set GEMINI_API_KEY<br/>& ELASTIC_ENDPOINT" --> F
+    F --> G["6 Open Browser<br/><code>http://localhost:8000</code>"]
+    G --> H["7 Ask Questions<br/>in Natural Language"]
+    H --> I["8 Get Insights<br/>& Visualizations"]
 
     style A fill:#1e3a5f,stroke:#22d3ee,color:#fff
     style B fill:#1a4a3a,stroke:#34d399,color:#fff

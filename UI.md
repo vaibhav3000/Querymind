@@ -195,7 +195,7 @@ That will preserve the product’s technical credibility.
 
 # Exact implementation priorities
 
-## Priority 1 — unify the section language
+## Priority 1 - unify the section language
 
 Every section should feel like one system.
 
@@ -209,7 +209,7 @@ Every section should feel like one system.
 
 ---
 
-## Priority 2 — make the trust layer more architected
+## Priority 2 - make the trust layer more architected
 
 This is the most likely place to make the page feel serious.
 
@@ -223,7 +223,7 @@ This is the most likely place to make the page feel serious.
 
 ---
 
-## Priority 3 — make FAQ boxed and contained
+## Priority 3 - make FAQ boxed and contained
 
 This section should feel like an editorial module, not a support page.
 
@@ -236,7 +236,7 @@ This section should feel like an editorial module, not a support page.
 
 ---
 
-## Priority 4 — make the pipeline section less equal
+## Priority 4 - make the pipeline section less equal
 
 The third card should dominate.
 
@@ -249,7 +249,7 @@ The third card should dominate.
 
 ---
 
-## Priority 5 — make the footer monumental
+## Priority 5 - make the footer monumental
 
 The footer should be a closing signature.
 

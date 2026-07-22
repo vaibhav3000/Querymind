@@ -1,5 +1,5 @@
 """
-QueryMind — Main FastAPI Application
+QueryMind - Main FastAPI Application
 Orchestrates the 4-layer pipeline: translate → execute → reason → output
 """
 import time
@@ -218,7 +218,7 @@ async def run_query(request: QueryRequest):
             )
             fact_verified = fact_res.passed
             fact_warnings = fact_res.warnings
-        fact_status = "✓ Findings verified" if fact_verified else "⚠️ Verification Warning"
+        fact_status = " Findings verified" if fact_verified else " Verification Warning"
 
         # ── Build Chart ───────────────────────────────────────────────────────
         chart = None

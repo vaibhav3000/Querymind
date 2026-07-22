@@ -97,7 +97,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // Set Fact Verification Badge
-    factBadge.textContent = data.fact_status || "✓ Findings verified";
+    factBadge.textContent = data.fact_status || " Findings verified";
     factBadge.className = "badge";
     if (data.fact_status && data.fact_status.includes("Warning")) {
       factBadge.classList.add("badge-fact-warning");

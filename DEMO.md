@@ -1,4 +1,4 @@
-# QueryMind — 2-Minute Hackathon Presentation Runbook
+# QueryMind - 2-Minute Hackathon Presentation Runbook
 
 This script guides you through demonstrating the QueryMind dashboard to hackathon judges or stakeholders in exactly 2 minutes.
 
@@ -14,10 +14,10 @@ This script guides you through demonstrating the QueryMind dashboard to hackatho
 
 ---
 
-## ⏱️ Presentation Script (0:00 - 2:00)
+##  Presentation Script (0:00 - 2:00)
 
 ### **Part 1: The Elevator Pitch (0:00 - 0:30)**
-* **Speaker:** "Hello judges! Today, we are presenting **QueryMind** — a 4-layer agentic intelligence pipeline that bridges the gap between natural language business questions and Elasticsearch data insights. Translating human questions to complex database queries usually suffers from column hallucination and silent semantic errors. QueryMind solves this by utilizing Google Gemini for translation and reasoning, combined with direct ES|QL validation."
+* **Speaker:** "Hello judges! Today, we are presenting **QueryMind** - a 4-layer agentic intelligence pipeline that bridges the gap between natural language business questions and Elasticsearch data insights. Translating human questions to complex database queries usually suffers from column hallucination and silent semantic errors. QueryMind solves this by utilizing Google Gemini for translation and reasoning, combined with direct ES|QL validation."
 
 ### **Part 2: Running a Query (0:30 - 1:00)**
 * **Speaker:** "Let's see it in action. I'm going to ask: *'Which products have declining reviews in EU Q1?'*"

@@ -3,7 +3,7 @@ import React from "react";
 export function GridOverlay() {
   return (
     <div className="absolute inset-0 z-10 pointer-events-none overflow-hidden select-none">
-      {/* 1. Fine repeating background grid — reduced to subtle texture */}
+      {/* 1. Fine repeating background grid - reduced to subtle texture */}
       <div className="absolute inset-0 opacity-[0.025] mix-blend-screen">
         <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
           <defs>
@@ -15,7 +15,7 @@ export function GridOverlay() {
         </svg>
       </div>
 
-      {/* 2. Key structural guides — softened */}
+      {/* 2. Key structural guides - softened */}
       <div className="absolute inset-0 mix-blend-screen opacity-[0.06]">
         {/* Left vertical guide */}
         <div className="absolute left-[10%] md:left-[16%] top-0 bottom-0 border-l border-zinc-600" />

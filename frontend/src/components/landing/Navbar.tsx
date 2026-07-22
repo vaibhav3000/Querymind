@@ -13,7 +13,7 @@ export function Navbar() {
         <span className="tracking-wide font-sans ml-1 text-sm font-semibold uppercase">QueryMind</span>
       </div>
 
-      {/* Nav Links — reduced opacity to make CTA dominant */}
+      {/* Nav Links - reduced opacity to make CTA dominant */}
       <div className="hidden md:flex items-center gap-8 text-xs font-medium tracking-wider text-zinc-500 uppercase">
         <a href="#features" className="hover:text-white/80 transition-colors duration-200">
           Product
@@ -29,7 +29,7 @@ export function Navbar() {
         </a>
       </div>
 
-      {/* CTA Button — solid button, not just underlined text */}
+      {/* CTA Button - solid button, not just underlined text */}
       <div>
         <a
           href="/workspace"

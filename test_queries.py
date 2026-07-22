@@ -18,7 +18,7 @@ QUERIES = [
 def run_tests():
     url = "http://127.0.0.1:8000/query"
     
-    print("🚀 Starting QueryMind Sequential Benchmark Test...\n" + "="*50)
+    print(" Starting QueryMind Sequential Benchmark Test...\n" + "="*50)
     
     for i, q in enumerate(QUERIES, 1):
         print(f"\n[{i}/{len(QUERIES)}] Query: '{q}'")
@@ -40,20 +40,20 @@ def run_tests():
                 title = insight.get("title", "No Insight Title")
                 interpretation = insight.get("interpretation", "No interpretation generated")
                 
-                print(f"✅ SUCCESS")
+                print(f" SUCCESS")
                 print(f"ES|QL: {esql}")
                 print(f"Insight Title: {title}")
                 print(f"Interpretation: {interpretation}")
                 
                 # Check if it hit the reasoning fallback
                 if "unavailable" in interpretation.lower() or "summary only" in interpretation.lower():
-                    print("⚠️ WARNING: Hit reasoning agent fallback!")
+                    print(" WARNING: Hit reasoning agent fallback!")
                     
             else:
-                print(f"❌ FAILED (HTTP {response.status_code}): {response.text}")
+                print(f" FAILED (HTTP {response.status_code}): {response.text}")
                 
         except Exception as e:
-            print(f"❌ ERROR: {str(e)}")
+            print(f" ERROR: {str(e)}")
             
         if i < len(QUERIES):
             print("Sleeping for 20 seconds to respect rate limits...")

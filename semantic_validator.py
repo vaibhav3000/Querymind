@@ -1,5 +1,5 @@
 """
-QueryMind — Semantic Validator Layer
+QueryMind - Semantic Validator Layer
 Classifies user queries and validates generated ES|QL structures.
 """
 import re

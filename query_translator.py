@@ -1,5 +1,5 @@
 """
-QueryMind — Layer 1: Query Translation Agent
+QueryMind - Layer 1: Query Translation Agent
 Uses Gemini Flash to convert NL → ES|QL with schema grounding.
 """
 import json
@@ -71,7 +71,7 @@ CRITICAL RULES:
 4. Use valid ES|QL syntax only (not SQL). Example of correct syntax:
    FROM orders_index | STATS revenue = SUM(total_price) BY category
    FROM orders_index | STATS avg_price = AVG(total_price) BY country
-5. Output ONLY valid JSON — no markdown, no explanation.
+5. Output ONLY valid JSON - no markdown, no explanation.
 
 SCHEMA CONTEXT (use ONLY these fields):
 {self._schema_text}
@@ -282,7 +282,7 @@ FROM orders_index
         try:
             result = await self._call_gemini(user_query, query_type, model_name)
             
-            # Validate schema — reject hallucinated columns
+            # Validate schema - reject hallucinated columns
             validated = self._validate_schema(result)
             
             if validated.confidence >= config.schema_confidence_threshold:

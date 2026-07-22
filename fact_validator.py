@@ -1,5 +1,5 @@
 """
-QueryMind — Fact Validator Layer
+QueryMind - Fact Validator Layer
 Sanity checks findings and interpretations against raw rows to prevent hallucinations.
 """
 import re

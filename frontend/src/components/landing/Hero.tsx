@@ -8,7 +8,7 @@ export function Hero() {
   return (
     <section className="relative w-full min-h-screen bg-black overflow-hidden flex flex-col justify-between">
 
-      {/* 1. Background Video — significantly reduced darkness for rich timelapse atmosphere */}
+      {/* 1. Background Video - significantly reduced darkness for rich timelapse atmosphere */}
       <div className="absolute inset-0 z-0 select-none pointer-events-none overflow-hidden bg-black">
         <video
           autoPlay

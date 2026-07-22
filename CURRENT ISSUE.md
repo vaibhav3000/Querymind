@@ -2,7 +2,7 @@
 
 ## Current Status
 
-### Completed ✅
+### Completed 
 
 * FastAPI backend operational
 * QueryMind 4-layer pipeline implemented

@@ -49,7 +49,7 @@ export default function WorkspaceLayout({
             </button>
           </div>
 
-          {/* New Analysis Action Button — 44px height Linear-style pill button */}
+          {/* New Analysis Action Button - 44px height Linear-style pill button */}
           {!collapsed ? (
             <Link 
               href="/workspace" 
@@ -78,7 +78,7 @@ export default function WorkspaceLayout({
                 placeholder="Search workspace..."
                 className="w-full pl-9 pr-10 py-1.5 bg-zinc-100/60 border border-zinc-200/60 rounded-md text-[11px] text-zinc-700 placeholder-zinc-400 focus:outline-none focus:border-zinc-400 transition-colors"
               />
-              <span className="absolute right-2.5 top-2.5 text-[9px] font-mono text-zinc-400 bg-zinc-200/50 px-1 rounded">⌘K</span>
+              <span className="absolute right-2.5 top-2.5 text-[9px] font-mono text-zinc-400 bg-zinc-200/50 px-1 rounded">K</span>
             </div>
           )}
 

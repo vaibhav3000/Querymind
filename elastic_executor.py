@@ -1,5 +1,5 @@
 """
-QueryMind — Layer 2: Elastic MCP Execution Layer
+QueryMind - Layer 2: Elastic MCP Execution Layer
 Handles query execution, fallbacks, retries, and timeout management.
 """
 import asyncio
@@ -316,7 +316,7 @@ class ElasticMCPExecutor:
                 result_region = await self.run_esql_query(no_region_query)
                 if result_region.status == QueryStatus.SUCCESS and result_region.row_count > 0:
                     result_region.fallback_applied = True
-                    result_region.fallback_description = "Removed regional filter — showing global results"
+                    result_region.fallback_description = "Removed regional filter - showing global results"
                     result_region.fallback_distance = 2
                     return result_region
 
@@ -335,7 +335,7 @@ class ElasticMCPExecutor:
                 status=QueryStatus.NO_DATA,
                 suggestion="No data found. Try broadening your search criteria.",
                 fallback_applied=True,
-                fallback_description="Tried time expansion and region removal — still 0 results",
+                fallback_description="Tried time expansion and region removal - still 0 results",
                 fallback_distance=3
             )
 
@@ -416,7 +416,7 @@ class ElasticMCPExecutor:
                         row_count=len(rows),
                         execution_time_ms=int((time.monotonic() - start_time) * 1000),
                         fallback_applied=True,
-                        fallback_description="MCP endpoint down — used REST API fallback"
+                        fallback_description="MCP endpoint down - used REST API fallback"
                     )
         except Exception as e:
             pass

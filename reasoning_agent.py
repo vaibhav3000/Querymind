@@ -1,5 +1,5 @@
 """
-QueryMind — Layer 3: Reasoning Agent
+QueryMind - Layer 3: Reasoning Agent
 Uses Gemini Pro to interpret Elastic results and generate grounded insights.
 """
 import json
@@ -248,7 +248,7 @@ OUTPUT FORMAT (strict JSON, no other text):
                 if "declining" in interpretation and avg_rating > 4.0:
                     confidence = min(confidence, 50)
                     parsed["caveats"] = parsed.get("caveats", []) + [
-                        f"Note: Average rating ({avg_rating:.1f}) is relatively high — 'declining' framing may not match data."
+                        f"Note: Average rating ({avg_rating:.1f}) is relatively high - 'declining' framing may not match data."
                     ]
 
         return confidence
@@ -277,7 +277,7 @@ OUTPUT FORMAT (strict JSON, no other text):
             key_findings=findings[:3],
             interpretation=f"Query returned {elastic_result.row_count} results in {elastic_result.execution_time_ms}ms. See raw data for details.",
             confidence=60,
-            caveats=["AI reasoning unavailable — showing statistical summary only"]
+            caveats=["AI reasoning unavailable - showing statistical summary only"]
         )
 
 

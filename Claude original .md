@@ -68,7 +68,7 @@ Gemini 3 Flash (for speed, not reasoning)
 * Reject ambiguous queries immediately  
 * Confirm user intent via structured output
 
-**Step 2: Schema Linking** ⚠️ **CRITICAL FAILURE POINT**
+**Step 2: Schema Linking**  **CRITICAL FAILURE POINT**
 
 * Elastic has: product\_reviews index, geo\_data lookup, time\_series data  
 * Agent must map: "reviews" → product\_reviews.rating, "EU" → geo\_data.region, "Q1" → timestamp range  
@@ -498,12 +498,12 @@ if query\_uses\_invalid\_column:
 
 ### **Gotchas**
 
-* ⚠️ **Elastic 9.2+ required** for Agent Builder MCP. Test connectivity on Day 1\.  
-* ⚠️ **Schema must be pre-populated in prompt.** LLMs hallucinate columns without explicit list.  
-* ⚠️ **ES|QL has different syntax than legacy Query DSL.** Ensure all queries use ES|QL.  
-* ⚠️ **Timeout cascades.** If Elastic times out, agent keeps retrying forever. Add max\_retries=3.  
-* ⚠️ **Chart.js is minimal.** Pre-build 3 chart types (bar, line, stat) and reuse.  
-* ⚠️ **Google Cloud Agent Builder UI can be slow.** Use REST API for faster iteration.
+*  **Elastic 9.2+ required** for Agent Builder MCP. Test connectivity on Day 1\.  
+*  **Schema must be pre-populated in prompt.** LLMs hallucinate columns without explicit list.  
+*  **ES|QL has different syntax than legacy Query DSL.** Ensure all queries use ES|QL.  
+*  **Timeout cascades.** If Elastic times out, agent keeps retrying forever. Add max\_retries=3.  
+*  **Chart.js is minimal.** Pre-build 3 chart types (bar, line, stat) and reuse.  
+*  **Google Cloud Agent Builder UI can be slow.** Use REST API for faster iteration.
 
 ### **Pre-Submission Checklist**
 
@@ -562,9 +562,9 @@ Everything pre-built (MCP, Gemini 3, Elastic SDK). Main work \= prompt engineeri
 
 **Win Probability:** HIGH
 
-✅ Uses Elastic MCP directly (judges love this)  
- ✅ Closed-loop (query → insight)  
- ✅ Practical (real e-commerce use case)  
- ✅ Defensive (handles failures)  
- ✅ Demo-able (3 min video, live endpoint)
+ Uses Elastic MCP directly (judges love this)  
+  Closed-loop (query → insight)  
+  Practical (real e-commerce use case)  
+  Defensive (handles failures)  
+  Demo-able (3 min video, live endpoint)
 

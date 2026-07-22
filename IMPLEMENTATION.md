@@ -30,7 +30,7 @@ Low-Medium
 
 ---
 
-# PHASE 1 — Stabilize Core Pipeline
+# PHASE 1 - Stabilize Core Pipeline
 
 Goal:
 Every query succeeds reliably.
@@ -95,7 +95,7 @@ Optional
 
 ---
 
-# PHASE 2 — Advanced Analytics Layer
+# PHASE 2 - Advanced Analytics Layer
 
 Goal:
 Move beyond query execution.
@@ -161,7 +161,7 @@ Consistent trend.
 
 ---
 
-# PHASE 3 — Agentic Architecture
+# PHASE 3 - Agentic Architecture
 
 Goal:
 Real multi-agent system.
@@ -244,7 +244,7 @@ Recommendations
 
 ---
 
-# PHASE 4 — Elastic MCP Integration
+# PHASE 4 - Elastic MCP Integration
 
 Goal:
 Native MCP Architecture
@@ -330,7 +330,7 @@ Snowflake MCP
 
 ---
 
-# PHASE 5 — Vertex AI Integration
+# PHASE 5 - Vertex AI Integration
 
 Goal:
 Cloud-native agent orchestration.
@@ -403,7 +403,7 @@ Elastic
 
 ---
 
-# PHASE 6 — Data Layer Expansion
+# PHASE 6 - Data Layer Expansion
 
 Goal:
 Realistic analytics platform.
@@ -464,7 +464,7 @@ Forecasting
 
 ---
 
-# PHASE 7 — Judge-Winning Features
+# PHASE 7 - Judge-Winning Features
 
 Goal:
 Memorable differentiators.
@@ -551,7 +551,7 @@ Generates recommendations.
 
 ---
 
-# PHASE 8 — Production Readiness
+# PHASE 8 - Production Readiness
 
 ---
 
