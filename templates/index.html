@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QueryMind Dashboard</title>
+  <link rel="stylesheet" href="/static/styles.css?v=1">
+  <!-- Load Chart.js from CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Header -->
+    <header>
+      <h1>QueryMind</h1>
+      <div class="subtitle">Natural Language Analytics for Elastic</div>
+    </header>
+
+    <!-- Query Input Section -->
+    <section class="glass-panel input-section">
+      <div class="input-group">
+        <textarea id="queryInput" placeholder="Ask a business intelligence question... e.g. Which products have declining reviews in EU Q1?"></textarea>
+        <button id="submitBtn" class="btn-primary">Execute Query</button>
+      </div>
+
+      <!-- Example Suggestions -->
+      <div class="examples-container">
+        <div class="examples-label">Example Queries</div>
+        <div class="examples-grid">
+          <button class="btn-example">Which products have declining reviews in EU Q1?</button>
+          <button class="btn-example">Top 10 products by revenue last month</button>
+          <button class="btn-example">Average order value by country</button>
+          <button class="btn-example">Products with less than 3 star rating in Germany</button>
+          <button class="btn-example">Most reviewed products in APAC this quarter</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Loading Panel -->
+    <div id="loadingIndicator" class="loading-indicator">
+      <div class="spinner"></div>
+      <div>Translating intents, executing ES|QL query, and generating insights...</div>
+    </div>
+
+    <!-- Results Panel Grid -->
+    <section id="resultsDashboard" class="dashboard-grid" style="display: none;">
+      
+      <!-- Left: Text Insights -->
+      <div class="glass-panel result-card">
+        <div class="badge-row">
+          <span id="statusBadge" class="badge">Success</span>
+          <span id="confidenceBadge" class="badge badge-confidence">95% Confidence</span>
+          <span id="factBadge" class="badge">✓ Findings verified</span>
+        </div>
+        
+        <div id="metadataRow" style="display: flex; gap: 1.25rem; font-size: 0.85rem; color: var(--text-muted); flex-wrap: wrap; border-bottom: 1px solid var(--panel-border); padding-bottom: 0.75rem; margin-bottom: 0.5rem;">
+          <div>⏱️ <span id="metaTime" style="color: var(--text-main); font-weight: 500;">50</span>ms execution</div>
+          <div>📊 <span id="metaRows" style="color: var(--text-main); font-weight: 500;">5</span> rows</div>
+          <div>🗂️ <span id="metaIndices" style="color: var(--text-main); font-weight: 500;">reviews_index</span></div>
+        </div>
+        
+        <h2 id="insightTitle" style="font-family: 'Outfit', sans-serif; font-size: 1.5rem; color: var(--primary);">Mock Insight</h2>
+        
+        <div>
+          <h3 style="font-size: 1rem; color: var(--text-muted); margin-bottom: 0.5rem;">Key Findings</h3>
+          <ul id="findingsList" class="findings-list">
+            <!-- Populated dynamically -->
+          </ul>
+        </div>
+
+        <div>
+          <h3 style="font-size: 1rem; color: var(--text-muted); margin-bottom: 0.5rem;">Interpretation</h3>
+          <div id="interpretationContent" class="interpretation-box">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Explainability Trace Panel -->
+        <div class="trace-panel" style="margin-top: 1rem; padding: 1rem;">
+          <h3 style="font-size: 0.85rem; text-transform: uppercase; margin-bottom: 0.5rem; letter-spacing: 0.05em; color: var(--accent);">Pipeline Trace</h3>
+          <div class="stepper">
+            <div class="step">
+              <span class="step-label">Query Classification:</span>
+              <span id="traceQueryType" class="step-value">-</span>
+            </div>
+            <div class="step">
+              <span class="step-label">Generated ES|QL:</span>
+              <pre id="traceEsql" style="font-size: 0.75rem; margin-top: 0.25rem; color: #60a5fa; border: none; padding: 0.25rem; background: rgba(0,0,0,0.15); border-radius: 4px; overflow-x: auto; white-space: pre-wrap; word-break: break-all;"></pre>
+            </div>
+            <div class="step">
+              <span class="step-label">Fallback Status:</span>
+              <span id="traceFallback" class="step-value">-</span>
+            </div>
+            <div class="step">
+              <span class="step-label">Retries Used:</span>
+              <span id="traceRetries" class="step-value">-</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="warningContainer" class="warning-box" style="display: none; margin-top: 1rem;">
+          <h3 style="font-size: 0.9rem; text-transform: uppercase; margin-bottom: 0.25rem;">Pipeline Warnings</h3>
+          <div id="warningContent"></div>
+        </div>
+      </div>
+
+      <!-- Right: Visualizations & Raw Data -->
+      <div class="glass-panel result-card" style="justify-content: space-between;">
+        <div>
+          <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.25rem; margin-bottom: 1.5rem;">Visualization</h2>
+          <div class="chart-container">
+            <canvas id="myChart" style="display: none;"></canvas>
+            <div id="chartFallback" class="chart-fallback">No visualization available.</div>
+          </div>
+        </div>
+
+        <!-- Raw JSON collapsible viewer -->
+        <details>
+          <summary>Raw JSON Pipeline Response</summary>
+          <pre id="jsonViewer"></pre>
+        </details>
+      </div>
+
+    </section>
+  </div>
+
+  <script src="/static/app.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+httpx
+pydantic
+google-generativeai
+python-dotenv
+jinja2
+elasticsearch

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git
+.github
+.env
+.venv
+venv/
+logs/
+grep.exe.stackdump
+*.log
